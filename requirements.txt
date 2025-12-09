@@ -1,0 +1,10 @@
+# Legacy requirements.txt for backward compatibility
+# Recommended: Use `uv pip install -e ".[dev]"` with pyproject.toml instead
+#
+# This file is kept for environments that don't support pyproject.toml
+
+Flask==3.0.0
+SQLAlchemy==2.0.23
+psycopg2-binary==2.9.9
+pytest==7.4.3
+pytest-cov==4.1.0
