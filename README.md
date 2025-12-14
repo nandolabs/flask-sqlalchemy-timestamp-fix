@@ -1,4 +1,5 @@
 # Flask SQLAlchemy Timestamp Bug Fix
+SQLAlchemy sessions are not thread-safe
 
 A real-world debugging project demonstrating how to diagnose and fix a common SQLAlchemy issue where database rows were being created **without timestamps** due to incorrect session handling in a background thread.
 
